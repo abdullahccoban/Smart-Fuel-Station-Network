@@ -1,0 +1,6 @@
+@FuelStation.Agent_HostAddress = http://localhost:5289
+
+GET {{FuelStation.Agent_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
